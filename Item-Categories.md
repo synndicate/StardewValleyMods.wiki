@@ -1,4 +1,3 @@
-# Overview
 Each item has an in-game category (ex. Strawberry is a **Fruit**, Pickles are an **Artisan Good**) that we want to leverage to structure the data. See [how the game stores and parses object data](https://stardewvalleywiki.com/Modding:Object_data). There are over 30 categories but some of these categories are not useful for understanding where our earnings are coming from (ex. sellAtPierresAndMarnies).
 
 EarningsTracker, while trying to change as little as possible, provides its own set of categories that subjectively seem more practical and defines a mapping between the in-game item categories to the custom ones. (Category mapping will be fully customizable by players in future versions)
