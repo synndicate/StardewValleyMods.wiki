@@ -43,13 +43,11 @@ Most categories are mapped as a whole
 The items below do not follow the mapping above and instead are specifically placed in a different (more appropriate) category
 
 | Item | EarningsTracker | SDV | Notes |
-|----------|-------------|-------------|
+|----------|-------------|-------------| ----- |
 | Coffee | Artisan Goods | Craft | Mod could also potentially change coffee to receive Artisan bonuses |
-| Foraging Fruits | Foraging | Fruits | [^1] |
-| Foraging Flowers | Foraging | Flower | [^1] |
+| Foraging Fruits | Foraging | Fruits | Vanilla SDV makes the same exception in its end of day review |
+| Foraging Flowers | Foraging | Flower | Vanilla SDV makes the same exception in its end of day review |
 | Mixed Seeds | Crops | Other | |
 | Sweet Gem Berry | Crops | Other | |
 | Truffle | Animal Goods | Foraging | |
 | Wild Seeds | Foraging | Seeds | All other seeds are in Crops in EarningsTracker |
-
-[^1]: Vanilla SDV makes the same exception in its end of day review
