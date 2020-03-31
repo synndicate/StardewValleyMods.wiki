@@ -1,6 +1,4 @@
-# Earnings Tracker
-
-## Overview
+# Overview
 In Stardew Valley, money makes money. You buy seeds, grow them, and then sell the crops for a profit - which you then reinvest into other means of value generation. For players who are invested in optimizing their money-making strategies, it is useful to have a breakdown and visualization of their earnings over time.
 
 Earnings Tracker is a mod that will keep track of all items that are either directly sold to a store or put in the shipping bin overnight. The mod will also organize the data by (custom) item categories and the day in which the item was sold. The tracked data will be displayed on a separate web interface with plans to move the display to an in-game menu in a later version. Pretty big data visualizations are also always nice to look at 😄 
