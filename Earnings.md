@@ -12,6 +12,8 @@ code scrape (for ```.Money =``` and .```.Money +=```)
 
 total earnings is added to whenever the player.money field is set to a greater value than current
 
+| Source | Means of income |
+| --- | --- |
 | ```Debric.cs:808``` | Code allows for finding coins when breaking a certain debris type |
 | ```Game1.cs:5740``` | **Shipping bin income on new day** |
 | ```Game1.cs:9858,10335,10964``` | Debug commands affect in-game stats, also affects CJB Cheats |
