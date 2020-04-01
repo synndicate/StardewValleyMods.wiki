@@ -12,14 +12,14 @@ code scrape (for ```.Money =``` and .```.Money +=```)
 
 total earnings is added to whenever the player.money field is set to a greater value than current
 
-|| ```Debric.cs:808``` || Code allows for finding coins when breaking a certain debris type ||
-|| ```Game1.cs:5740``` || **Shipping bin income on new day** ||
-|| ```Game1.cs:9858,10335,10964``` || Debug commands affect in-game stats, also affects CJB Cheats ||
-|| ```Bus.cs:95,136``` || Looks like some unimplemented dialogue from talking to ppl on the bus can earn money ||
-|| ```AnimalQueryMenu.cs:252``` || **Selling animals** ||
-|| ```LetterViewerMenu.cs:188``` || **Money as mail attachment** ||
-|| ```QuestLog.cs:249``` || **Accepting quest reward** ||
-|| ```Utility.cs:7765``` || **Trashing in upgraded trash can** ||
+| ```Debric.cs:808``` | Code allows for finding coins when breaking a certain debris type |
+| ```Game1.cs:5740``` | **Shipping bin income on new day** |
+| ```Game1.cs:9858,10335,10964``` | Debug commands affect in-game stats, also affects CJB Cheats |
+| ```Bus.cs:95,136``` | Looks like some unimplemented dialogue from talking to ppl on the bus can earn money |
+| ```AnimalQueryMenu.cs:252``` | **Selling animals** |
+| ```LetterViewerMenu.cs:188``` | **Money as mail attachment** |
+| ```QuestLog.cs:249``` | **Accepting quest reward** |
+| ```Utility.cs:7765``` | **Trashing in upgraded trash can** |
 
 
 blanket not checking multiplayer
