@@ -1,50 +1,29 @@
-sdv has many ways a player can "earn" money, as tracked by the stat total money earned
+In Stardew Valley there are several ways to earn money besides just shipping and selling items. This mod keeps track of each income stream separately.
 
-the goal for this mod is to account for 100% of that value
+As a simple mod there are no direct ways to track how money is made, instead everything is implemented by checking key contexts/windows where money can be made by monitoring which menus are opened and closed. This is unfortunately not robust and the code will need to be adjusted anytime there is a new way to earn money. For now the mod will chalk everything up to an "unaccounted" category
 
-the hope is that we can hobble together unique combinations of attributes we can check in order to account for every possibility. this of course will need a final sanity-robustness check to future-proof other means of income. this is critical to the mod's viability
+## Means of Income
 
+These are all of the ways money contributes to a player's total money earned stat by my understanding of the codebase.
 
-***
-
-
-code scrape (for ```.Money =``` and .```.Money +=```)
-
-total earnings is added to whenever the player.money field is set to a greater value than current
-
-| Source | Means of income |
-| --- | --- |
-| ```Debric.cs:808``` | Code allows for finding coins when breaking a certain debris type |
-| ```Game1.cs:5740``` | **Shipping bin income on new day** |
-| ```Game1.cs:9858,10335,10964``` | Debug commands affect in-game stats, also affects CJB Cheats |
-| ```Bus.cs:95,136``` | Looks like some unimplemented dialogue from talking to ppl on the bus can earn money |
-| ```AnimalQueryMenu.cs:252``` | **Selling animals** |
-| ```LetterViewerMenu.cs:188``` | **Money as mail attachment** |
-| ```QuestLog.cs:249``` | **Accepting quest reward** |
-| ```Utility.cs:7765``` | **Trashing in upgraded trash can** |
-
-blanket not checking multiplayer
+| Source | Description | Notes |
+| --- | --- | --- |
+| **Ship** | Put in the shipping bin overnight | |
+| **Shop** | Sold directly to a shop | |
+| **Quest** | Money earned as quest rewards | |
+| **Mail** | Money received as a mail attachment | |
+| **Animal** | Selling an animal (not its products) | |
+| **Trash** | Reclaiming value from items trashed in an upgraded trash can | |
+| Debug | Debug commands and cheat mods | These are purposely not tracked. See note below |
+| Debris | Breaking "coin" debris | While in the game code, this doesn't seem to be implemented in game, not tracked |
+| Dialogue | Money gained as a part of a dialogue sequence | This only seems to happen in the [deleted bus content](https://stardewvalleywiki.com/Bus_Stop#Deleted_Content), not tracked |
 
 ***
+### Note
 
-## Solutions
+* Multiplayer and how it interacts with wallets is not supported at this time
 
-### Option 1
-Use update tick to periodically check and update total money earned. removing an item from inventory and earning money from anything besides selling the item will be misattributed
-* expensive 😕
+* Debug commands and mods that use it (CJB Cheats) will also contribute to a player's total money earned, this should be fixed in the source code and not handled by a mod. See #6
 
-### Option 2
-Update total money earned on MenuChanged events
-
-### Option 3
-Update total money earned on Input events
-* expensive 😕
-* impractical?
-
-### Moving Forward
-* will ignore coin debris and bus dialogue
-* ~will check update ticks and inventory change only when current location is a store (seed shop, fish shop, marnies)~
-    * time/effort/resources not worth benefit until detect major discrepancies during testing
-* will check on menu change for above menus
 
 
