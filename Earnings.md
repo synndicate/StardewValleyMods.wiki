@@ -43,7 +43,8 @@ Update total money earned on Input events
 
 ### Moving Forward
 * will ignore coin debris and bus dialogue
-* will check update ticks and inventory change only when current location is a store (seed shop, fish shop, marnies)
+* ~will check update ticks and inventory change only when current location is a store (seed shop, fish shop, marnies)~
+    * time/effort/resources not worth benefit until detect major discrepancies during testing
 * will check on menu change for above menus
 
 
