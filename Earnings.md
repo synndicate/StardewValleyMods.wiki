@@ -23,7 +23,7 @@ These are all of the ways money contributes to a player's total money earned sta
 
 * Multiplayer and how it interacts with wallets is not supported at this time
 
-* Debug commands and mods that use it (CJB Cheats) will also contribute to a player's total money earned, this should be fixed in the source code and not handled by a mod. See #6
+* Debug commands and mods that use it (CJB Cheats) will also contribute to a player's total money earned, this should be fixed in the source code and not handled by a mod. See [#6](https://github.com/synndicate/sdv-earnings-tracker/issues/6)
 
 
 
