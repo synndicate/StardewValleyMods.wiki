@@ -23,5 +23,27 @@ total earnings is added to whenever the player.money field is set to a greater v
 | ```QuestLog.cs:249``` | **Accepting quest reward** |
 | ```Utility.cs:7765``` | **Trashing in upgraded trash can** |
 
-
 blanket not checking multiplayer
+
+***
+
+## Solutions
+
+### Option 1
+Use update tick to periodically check and update total money earned. removing an item from inventory and earning money from anything besides selling the item will be misattributed
+* expensive 😕
+
+### Option 2
+Update total money earned on MenuChanged events
+
+### Option 3
+Update total money earned on Input events
+* expensive 😕
+* impractical?
+
+### Moving Forward
+* will ignore coin debris and bus dialogue
+* will check update ticks and inventory change only when current location is a store (seed shop, fish shop, marnies)
+* will check on menu change for above menus
+
+
