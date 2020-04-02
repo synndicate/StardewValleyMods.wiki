@@ -1,4 +1,4 @@
-mod will create a json file at /path/to/mod/data/EarningsData+<saveFolderName>.js
+mod will create a json file at /path/to/mod/data/EarningsData+saveFolderName.js
 
 this will contain all of the data captured by the mod
 
