@@ -7,88 +7,69 @@ this will contain all of the data captured by the mod
 snippet of full tree (just a day's shipping part)
 ~~~
 {
-  "Total": 2165,
-  "Categories": {
-    "Farming": {
-      "Total": 530,
-      "Items": [
-        {
-          "Name": "Apple",
-          "Qty": 1,
-          "Price": 100
-        },
-        {
-          "Name": "Cactus Fruit Jelly",
-          "Qty": 1,
-          "Price": 200
-        },
-        {
-          "Name": "Cheese",
-          "Qty": 1,
-          "Price": 230
-        }
-      ]
-    },
-    "Foraging": {
-      "Total": 160,
-      "Items": [
-        {
-          "Name": "Chanterelle",
-          "Qty": 1,
-          "Price": 160
-        }
-      ]
-    },
-    "Fishing": {
-      "Total": 900,
-      "Items": [
-        {
-          "Name": "Angler",
-          "Qty": 1,
-          "Price": 900
-        },
-        {
-          "Name": "Broken CD",
-          "Qty": 1,
-          "Price": 0
-        }
-      ]
-    },
-    "Mining": {
-      "Total": 225,
-      "Items": [
-        {
-          "Name": "Basalt",
-          "Qty": 1,
-          "Price": 175
-        },
-        {
-          "Name": "Baryte",
-          "Qty": 1,
-          "Price": 50
-        }
-      ]
-    },
-    "Other": {
-      "Total": 350,
-      "Items": [
-        {
-          "Name": "Acorn",
-          "Qty": 1,
-          "Price": 20
-        },
-        {
-          "Name": "Bean Starter",
-          "Qty": 1,
-          "Price": 30
-        },
-        {
-          "Name": "Cheese Cauliflower",
-          "Qty": 1,
-          "Price": 300
-        }
-      ]
+    "sdv-earnings-tracker": {
+        "total": 0,
+        "shipped": {},
+        "store": {},
+        "animals": 0,
+        "mail": 0,
+        "quest": 0,
+        "trash": 0,
+        "unknown": 0,
+        "years": [{
+            "total": 0,
+            "shipped": {},
+            "store": {},
+            "animals": 0,
+            "mail": 0,
+            "quest": 0,
+            "trash": 0,
+            "unknown": 0,
+            "seasons": [{
+                "total": 0,
+                "shipped": {},
+                "store": {},
+                "animals": 0,
+                "mail": 0,
+                "quest": 0,
+                "trash": 0,
+                "unknown": 0,
+                "weeks": [{
+                    "total": 0,
+                    "shipped": {},
+                    "store": {},
+                    "animals": 0,
+                    "mail": 0,
+                    "quest": 0,
+                    "trash": 0,
+                    "unknown": 0,
+                    "days": [{
+                        "total": 0,
+                        "shipped": {
+                            "total": 0,
+                            "farming": {
+                                "total": 0,
+                                "items": [{
+                                    "name": "",
+                                    "qty": 0,
+                                    "value": 0
+                                }]
+                            },
+                            "foraging": {},
+                            "fishing": {},
+                            "mining": {},
+                            "other": {}
+                        },
+                        "store": {},
+                        "animals": 0,
+                        "mail": 0,
+                        "quest": 0,
+                        "trash": 0,
+                        "unknown": 0
+                    }]
+                }]
+            }]
+        }]
     }
-  }
 }
 ~~~
